@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Horizon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Event Horizon</h1>
+    <p>Interactive Event Management Web App</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Add New Event</h2>
+
+      <p id="warning"></p>
+
+      <form id="eventForm">
+        <input type="text" id="eventName" placeholder="Event Name" />
+        <input type="date" id="eventDate" />
+        <textarea id="eventDescription" placeholder="Event Description"></textarea>
+        <button type="submit">Add Event</button>
+      </form>
+    </section>
+
+    <section class="search-section">
+      <input type="text" id="searchInput" placeholder="Search event by name or date..." />
+    </section>
+
+    <section class="events-section">
+      <h2>Upcoming Events</h2>
+      <div id="eventList" class="event-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Ayaz Ahmad | 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
